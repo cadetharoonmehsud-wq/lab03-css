@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<link rel="stylesheet" href="../styles/effects.css">
+
+<style>
+
+.gallery{
+display:flex;
+flex-wrap:wrap;
+gap:20px;
+padding:20px;
+}
+
+.gallery img{
+width:250px;
+border-radius:10px;
+transition:0.4s;
+}
+
+.gallery img:hover{
+transform:scale(1.1);
+box-shadow:0 10px 20px rgba(0,0,0,0.4);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h2>Image Styling Portfolio</h2>
+
+<div class="gallery">
+
+<img src="../images/gallery/pic1.jpg" class="shadow">
+
+<img src="../images/gallery/pic2.jpg" class="rounded shadow">
+
+<img src="../images/gallery/pic3.jpg" class="circle shadow">
+
+<img src="../images/gallery/pic4.jpg" class="rotate shadow">
+
+<img src="../images/gallery/pic5.jpg" class="scale shadow">
+
+<img src="../images/gallery/pic6.jpg" class="translate shadow">
+
+</div>
+
+</body>
+</html>
